@@ -1,3 +1,3 @@
-# RAVON IMPERIAL
+# RAVON IMPERIAL: версия для ravonimperial.uz
 
-Файлы сайта RAVON IMPERIAL (узбекский и русский).
+Готовые файлы сайта. Сборка не нужна, папка публикации: корень.

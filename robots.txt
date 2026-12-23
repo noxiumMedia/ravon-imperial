@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ravon-imperial-uz.higgsfield.app/sitemap.xml
+Sitemap: https://ravonimperial.uz/sitemap.xml
